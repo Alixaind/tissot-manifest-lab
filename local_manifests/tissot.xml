@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/xiaomi/tissot"
+           name="Alixaind/device_xiaomi_tissot_lab"
+           remote="github"
+           revision="main" />
+</manifest>
